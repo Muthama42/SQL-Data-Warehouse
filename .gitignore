@@ -1,0 +1,25 @@
+# Initial scaffold commit only. Keep the imported project assets local for now.
+README.md
+LICENSE
+
+datasets/**
+!datasets/.gitkeep
+!datasets/source_crm/
+!datasets/source_crm/.gitkeep
+!datasets/source_erp/
+!datasets/source_erp/.gitkeep
+
+docs/**
+!docs/.gitkeep
+
+scripts/**
+!scripts/.gitkeep
+!scripts/bronze/
+!scripts/bronze/.gitkeep
+!scripts/silver/
+!scripts/silver/.gitkeep
+!scripts/gold/
+!scripts/gold/.gitkeep
+
+tests/**
+!tests/.gitkeep
